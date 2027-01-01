@@ -1,0 +1,99 @@
+/* 知华科技 · https://www.zhuatech.cn/ · 微信 zhuatech / zhuatech2 */
+body:has(#guest) {
+  background: #f7f8fa;
+  min-height: 100vh;
+}
+.guest {
+  margin: auto;
+  max-width: 512px;
+  padding: 84px 16px 24px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.guest article,
+.guest-form {
+  background: #fff;
+  border: 1px solid #dedede;
+  margin-bottom: 16px;
+  padding: 24px;
+}
+.guest-form label {
+  margin-top: 16px;
+}
+.guest input:not([type="checkbox"]),
+.guest button {
+  height: 44px;
+}
+.guest .wide {
+  margin-top: 16px;
+  width: 100%;
+}
+.guest .ticket {
+  border-top: 3px solid #0064c8;
+}
+.ticket h1,
+.ticket h2 {
+  margin: 12px 0 8px;
+  font-size: 20px;
+  font-weight: 500;
+}
+.ticket p {
+  margin: 4px 0;
+}
+.ticket small {
+  display: block;
+  color: #666;
+  font-size: 12px;
+}
+.ticket p + small,
+.ticket a {
+  display: block;
+  margin-top: 12px;
+}
+.tear,
+.voucher {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px dashed #b1c1cf;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.voucher {
+  justify-content: space-between;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.voucher strong {
+  color: #0064c8;
+  font: 500 22px/32px monospace;
+  letter-spacing: 1px;
+}
+.tear input {
+  flex: 1;
+  font-size: 12px;
+}
+.share {
+  text-align: center;
+}
+.share canvas {
+  max-width: 100%;
+  height: auto !important;
+}
+.consent {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #555;
+}
+@media (max-width: 420px) {
+  .guest {
+    padding: 68px 12px 16px;
+  }
+  .guest .ticket,
+  .guest-form {
+    padding: 16px;
+  }
+}
+#guest .topbar small {
+  max-width: none;
+}
