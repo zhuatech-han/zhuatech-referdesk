@@ -1,0 +1,13 @@
+*
+!*.js
+!package*.json
+!LICENSE
+!scripts/
+!vendor/
+!test/
+!public/
+**/.DS_Store
+
+!frontend/
+frontend/node_modules/
+frontend/dist/
